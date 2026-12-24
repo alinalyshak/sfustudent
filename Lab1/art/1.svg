@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110">
+ <rect width="160" height="110" rx="14" fill="#b34150"/>
+ <path d="M12 20H148M12 90H148" stroke="#fddcaf" stroke-dasharray="4 4"/>
+ <text x="80" y="66" text-anchor="middle" fill="white" font-family="monospace" font-size="29">int • 42</text>
+</svg>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практикум JavaScript</title>
+  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Практикум JavaScript</h1>
+<form id="credit"><h2>01 / Рост долга</h2>
+<p>Ежегодно к долгу прибавляется 20 %. Когда сумма превысит порог?</p>
+<label>Ссуда M, тыс. ₽<input name="amount" inputmode="decimal" placeholder="100"></label>
+<label>Порог S, тыс. ₽<input name="target" inputmode="decimal" placeholder="120"></label>
+<button>Рассчитать срок</button><output></output></form>
+<form id="numbers"><h2>02 / Действительные числа</h2>
+<p>А. Сумма от последнего числа с отрицательным синусом до конца, включая само число. Углы указаны в радианах.</p>
+<p>Б. Удаление элементов, у которых модуль целой части состоит только из простых цифр.</p>
+<label>Числа через пробел<input name="series" placeholder="4 2,5 -1 23 0" maxlength="4000"></label>
+<button>Обработать массив</button><output></output></form>
+<form id="directories"><h2>04 / Список папок</h2>
+<label>Абсолютный путь к файлу<input name="file" placeholder="C:\Users\Student\photo.jpg"></label>
+<button>Найти папки</button><output></output></form>
+</main>
+</body>
+</html>

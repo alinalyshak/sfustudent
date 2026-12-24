@@ -1,0 +1,12 @@
+body { background: #f9f4ed; color: #37223a; font: 16px/1.5 system-ui; margin: 0; }
+main { width: min(92%,720px); margin: 3rem auto; }
+form { background: white; margin-bottom: 20px; padding: 5%; border-left: 5px solid #993752; }
+h2 { font-size: 21px; margin-top: 0; }
+label,output { display: block; font-weight: 600; }
+input,button { font: inherit; border-radius: 6px; padding: 10px 14px; }
+input { display: block; margin: 6px 0 16px; width: 100%; box-sizing: border-box; border: 1px solid #bba8b5; }
+button { color: white; background: #70254b; border: none; cursor: pointer; }
+button:hover { background: #993752; }
+output { white-space: pre-wrap; overflow-wrap: anywhere; color: #135c48; }
+output:not(:empty) { padding-top: 16px; }
+.error { color: #af1729; }

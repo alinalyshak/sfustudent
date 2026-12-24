@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "vite": "6.4.6"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "name": "practice-07",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "private": true
+}

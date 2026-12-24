@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вакансия C++</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<header><small>Открытая вакансия · Разработка</small>
+<h1>Программист C++</h1>
+<p>Расскажите о себе и о проекте, которым вы гордитесь. Все поля обязательны.</p></header>
+<form id="application">
+<fieldset><legend>01 / Как с вами связаться</legend>
+<label for="person">Имя и фамилия</label>
+<input id="person" name="person" autocomplete="name" type="text" placeholder="Имя и фамилия" maxlength="90" required>
+<label for="mail">Электронная почта</label>
+<input id="mail" name="mail" type="email" placeholder="Электронная почта" autocomplete="email" maxlength="120" required>
+<label for="tel">Телефон</label>
+<input id="tel" name="tel" type="tel" placeholder="Телефон, например +7 900 123-45-67" autocomplete="tel" maxlength="24" required>
+</fieldset>
+<fieldset><legend>02 / Профессиональный опыт</legend>
+<label for="years">Полных лет с C++</label>
+<input id="years" name="years" type="number" placeholder="Полных лет с C++" min="0" max="60" required>
+<label for="area">Специализация</label>
+<select id="area" name="area" required>
+<option value="">Выберите специализацию</option>
+<option>Серверная разработка</option><option>Встраиваемые системы</option><option>Графика и игры</option>
+</select>
+<label for="story">Проект и ваша роль</label>
+<textarea id="story" name="story" rows="4" placeholder="Опишите проект и вашу роль" minlength="10" maxlength="1500" required></textarea>
+</fieldset>
+<label class="check"><input type="checkbox" name="agree" id="agree" required> Даю согласие на обработку данных</label>
+<button>Отправить заявку</button>
+</form>
+</main>
+</body>
+</html>

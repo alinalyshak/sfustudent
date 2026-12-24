@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Знакомство с C++</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="start">
+  <small>Записки программиста / 03</small>
+  <h1>C++ и цена одной операции</h1>
+  <nav aria-label="Содержание"><ol>
+    <li><a href="#origin">История</a></li>
+    <li><a href="#types">Обзор языка</a></li>
+    <li><a href="#demo">Примеры кода</a></li>
+  </ol></nav>
+</header>
+<main>
+<section id="origin">
+  <h2>Как появился C++</h2>
+  <img src="art/0.svg" alt="Переход от C к C++">
+  <p>В <time>1979</time> году в Bell Labs Бьёрн Страуструп работал над языком «C с классами». Классы из Simula помогали описывать модель сложной системы, а C позволял управлять ресурсами машины. Страуструп хотел объединить эти возможности.</p>
+  <p>В 1983 году язык получил имя <strong>C++</strong>. Знак <code>++</code> заимствован у оператора увеличения на единицу. В 1998 году вышел первый стандарт ISO. <a href="https://www.stroustrup.com/bs_faq.html">Автор рассказывает об истории языка</a>.</p>
+</section>
+<section id="types">
+  <h2>Обзор языка</h2>
+  <img src="art/1.svg" alt="Переменная целого типа со значением 42">
+  <p>Обычно компилятор переводит исходный код в машинные инструкции. Тип операнда влияет на выбор операции. Например, <code>7 / 2</code> даёт 3, а <code>7.0 / 2</code> даёт 3,5.</p>
+  <ul><li>Класс объединяет данные и функции.</li><li>Шаблон описывает алгоритм сразу для нескольких типов.</li></ul>
+  <p>В <a href="https://en.cppreference.com/w/cpp/container.html">стандартной библиотеке</a> есть готовые контейнеры.</p>
+  <ul class="features"><li>vector хранит последовательность переменной длины.</li><li>map находит значение по ключу.</li></ul>
+  <table>
+    <caption>Типы значений</caption>
+    <thead><tr><th>Тип</th><th>Назначение</th><th>Пример</th></tr></thead>
+    <tbody><tr><th>int</th><td>Целое число</td><td>42</td></tr>
+    <tr><th>double</th><td>Вещественное число</td><td>3.5</td></tr>
+    <tr><th>bool</th><td>Логическое значение</td><td>true</td></tr></tbody>
+    <tfoot><tr><td colspan="3">Встроенные типы C++</td></tr></tfoot>
+  </table>
+</section>
+<section id="demo">
+  <h2>Примеры кода</h2>
+  <img src="art/2.svg" alt="Умножение семи на шесть">
+  <p>Вычислим площадь прямоугольника. Сначала объявим функцию.</p>
+  <pre><code><b>int</b> <span>area</span>(<b>int</b> w, <b>int</b> h) {
+    <b>return</b> w * h;
+}</code></pre>
+  <p>Добавим вызов функции и выведем результат в консоль.</p>
+  <pre><code><i>#include &lt;iostream&gt;</i>
+<b>int</b> <span>main</span>() {
+    std::cout &lt;&lt; <span>area</span>(<i>7</i>, <i>6</i>);
+}</code></pre>
+  <p>Программа напечатает <samp>42</samp>.</p>
+</section>
+</main>
+<footer><a href="#start">К содержанию ↑</a>
+<details open><summary>Использованные теги</summary><p>a, b, body, caption, code, details, footer, h1, h2, head, header, html, i, img, li, link, main, meta, nav, ol, p, pre, samp, section, small, span, strong, summary, table, tbody, td, tfoot, th, thead, time, title, tr, ul</p></details>
+<details open><summary>Свойства CSS</summary><p>background, background-color, border, border-bottom, border-collapse, border-radius, border-top, box-sizing, color, cursor, display, flex-wrap, float, font, font-display, font-family, font-size, font-style, font-weight, gap, height, letter-spacing, line-height, list-style-image, margin, margin-inline, margin-left, margin-right, margin-top, max-width, overflow-wrap, overflow-x, padding, padding-block, padding-left, padding-top, scroll-behavior, scroll-margin-block, src, text-align, text-decoration-thickness, text-transform, text-underline-offset, width</p></details></footer>
+</body>
+</html>

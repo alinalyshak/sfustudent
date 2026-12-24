@@ -1,0 +1,135 @@
+body { margin: 0; background: black; color: white; font: 12px Arial, sans-serif; }
+main { display: flex; flex-wrap: wrap; }
+main > div { display: none; }
+span { display: flex; align-items: center; justify-content: center; border: 15px solid black; box-sizing: border-box; }
+
+@media (width < 768px) {
+  .a { display: block; order: 1; flex: 0 0 calc(100% * 32 / 48); height: 150px; }
+  .a span { height: 150px; }
+  .d { display: block; order: 2; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .d span { height: 150px; }
+  .e { display: block; order: 3; flex: 0 0 calc(100% * 24 / 48); height: 300px; }
+  .e span { height: 300px; }
+  .f { display: block; order: 4; flex: 0 0 calc(100% * 24 / 48); height: 300px; }
+  .f span { height: 300px; }
+  .g { display: block; order: 5; flex: 0 0 calc(100% * 48 / 48); height: 300px; }
+  .g span { height: 300px; }
+  .j { display: block; order: 6; flex: 0 0 calc(100% * 48 / 48); height: 300px; }
+  .j span { height: 300px; }
+  .m { display: block; order: 7; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .m span { height: 150px; }
+  .n { display: block; order: 8; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .n span { height: 150px; }
+  .k { display: block; order: 9; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .k span { height: 150px; }
+  .l { display: block; order: 10; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .l span { height: 150px; }
+  .p { display: block; order: 11; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .p span { height: 150px; }
+  .q { display: block; order: 12; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .q span { height: 150px; }
+  .r { display: block; order: 13; flex: 0 0 calc(100% * 48 / 48); height: 300px; }
+  .r span { height: 300px; }
+  .t { display: block; order: 14; flex: 0 0 calc(100% * 48 / 48); height: 150px; }
+  .t span { height: 150px; }
+  .u { display: block; order: 15; flex: 0 0 calc(100% * 48 / 48); height: 150px; }
+  .u span { height: 150px; }
+  .v { display: block; order: 16; flex: 0 0 calc(100% * 48 / 48); height: 300px; }
+  .v span { height: 300px; }
+}
+
+@media (768px <= width < 1200px) {
+  .a { display: block; order: 1; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .a span { height: 150px; }
+  .b { display: block; order: 2; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .b span { height: 150px; }
+  .d { display: block; order: 3; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .d span { height: 150px; }
+  .e { display: block; order: 4; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .e span { height: 150px; }
+  .f { display: block; order: 5; flex: 0 0 calc(100% * 24 / 48); height: 150px; }
+  .f span { height: 150px; }
+  .g { display: block; order: 6; flex: 0 0 calc(100% * 48 / 48); height: 150px; }
+  .g span { height: 150px; }
+  .h { display: block; order: 7; flex: 0 0 calc(100% * 12 / 48); height: 300px; }
+  .h span { height: 300px; }
+  .j { display: block; order: 8; flex: 0 0 calc(100% * 18 / 48); height: 300px; }
+  .j span { height: 300px; }
+  .k { display: block; order: 9; flex: 0 0 calc(100% * 9 / 48); height: 300px; }
+  .k span { height: 300px; }
+  .l { display: block; order: 10; flex: 0 0 calc(100% * 9 / 48); height: 300px; }
+  .l span { height: 300px; }
+  .i { display: block; order: 11; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .i span { height: 150px; }
+  .m { display: block; order: 12; flex: 0 0 calc(100% * 9 / 48); height: 150px; }
+  .m span { height: 150px; }
+  .n { display: block; order: 13; flex: 0 0 calc(100% * 9 / 48); height: 150px; }
+  .n span { height: 150px; }
+  .o { display: block; order: 14; flex: 0 0 calc(100% * 18 / 48); height: 150px; }
+  .o span { height: 150px; }
+  .p { display: block; order: 15; flex: 0 0 calc(100% * 16 / 48); height: 150px; margin-inline-start: calc(100% * 4 / 48); }
+  .p span { height: 150px; }
+  .q { display: block; order: 16; flex: 0 0 calc(100% * 16 / 48); height: 150px; margin-inline-start: calc(100% * 8 / 48); }
+  .q span { height: 150px; }
+  .r { display: block; order: 17; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .r span { height: 300px; }
+  .t { display: block; order: 18; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .t span { height: 150px; }
+  .v { display: block; order: 19; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .v span { height: 300px; }
+  .u { display: block; order: 20; flex: 0 0 calc(100% * 16 / 48); height: 150px; margin-inline-start: calc(100% * 16 / 48); }
+  .u span { height: 150px; }
+}
+
+@media (width >= 1200px) {
+  .a { display: block; order: 1; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .a span { height: 150px; }
+  .b { display: block; order: 2; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .b span { height: 150px; }
+  .c { display: block; order: 3; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .c span { height: 150px; }
+  .d { display: block; order: 4; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .d span { height: 150px; }
+  .e { display: block; order: 5; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .e span { height: 150px; }
+  .g { display: block; order: 6; flex: 0 0 calc(100% * 32 / 48); height: 150px; }
+  .g span { height: 300px; }
+  .f { display: block; order: 7; flex: 0 0 calc(100% * 16 / 48); height: 150px; }
+  .f span { height: 150px; }
+  .h { display: block; order: 8; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .h span { height: 225px; }
+  .j { display: block; order: 9; flex: 0 0 calc(100% * 18 / 48); height: 150px; }
+  .j span { height: 300px; }
+  .m { display: block; order: 10; flex: 0 0 calc(100% * 9 / 48); height: 150px; }
+  .m span { height: 150px; }
+  .n { display: block; order: 11; flex: 0 0 calc(100% * 9 / 48); height: 150px; }
+  .n span { height: 150px; }
+  .o { display: block; order: 12; flex: 0 0 calc(100% * 18 / 48); height: 75px; margin-inline-start: calc(100% * 30 / 48); }
+  .o span { height: 300px; }
+  .i { display: block; order: 13; flex: 0 0 calc(100% * 12 / 48); height: 75px; }
+  .i span { height: 225px; }
+  .k { display: block; order: 14; flex: 0 0 calc(100% * 9 / 48); height: 150px; margin-inline-start: calc(100% * 12 / 48); }
+  .k span { height: 150px; }
+  .l { display: block; order: 15; flex: 0 0 calc(100% * 9 / 48); height: 150px; }
+  .l span { height: 150px; }
+  .p { display: block; order: 16; flex: 0 0 calc(100% * 8 / 48); height: 150px; margin-inline-start: calc(100% * 8 / 48); }
+  .p span { height: 150px; }
+  .q { display: block; order: 17; flex: 0 0 calc(100% * 8 / 48); height: 150px; margin-inline-start: calc(100% * 16 / 48); }
+  .q span { height: 150px; }
+  .r { display: block; order: 18; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .r span { height: 300px; }
+  .s { display: block; order: 19; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .s span { height: 300px; }
+  .t { display: block; order: 20; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .t span { height: 150px; }
+  .u { display: block; order: 21; flex: 0 0 calc(100% * 12 / 48); height: 150px; }
+  .u span { height: 150px; }
+  .v { display: block; order: 22; flex: 0 0 calc(100% * 24 / 48); height: 150px; margin-inline-start: calc(100% * 24 / 48); }
+  .v span { height: 150px; }
+}
+
+@media (width >= 1200px) {
+  .f { margin-inline-end: calc(100% * 32 / 48); }
+  .i { margin-inline-end: 75%; }
+  .l { margin-inline-end: 37.5%; }
+}

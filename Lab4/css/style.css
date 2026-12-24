@@ -1,0 +1,29 @@
+body { background: #131125; color: #fff3de; font: 16px system-ui; margin: 0; }
+main { width: min(94%,820px); margin: 4vh auto; text-align: center; }
+h1,h2 { font-weight: 500; }
+.sky {
+  height: 360px; position: relative; overflow: hidden; border-radius: 30px;
+  background: radial-gradient(circle,#fff 1px, transparent 1.5px) 20px 10px/103px 81px,
+              radial-gradient(circle,#e5b3e3 1px,transparent 1.5px) 0 0/71px 135px,
+              linear-gradient(140deg,#211641,#6c345e 72%,#cc6a76);
+}
+.planet { position: absolute; width: 290px; height: 290px; border-radius: 50%; right: -40px; bottom: -180px;
+  background: linear-gradient(160deg,#ffc887 12%,#de7765 12% 18%,#f69567 18% 25%,#8d375a 25%); }
+.planet::after { content: ""; position: absolute; inset: 30px -100px 190px; border: 10px solid #ffd9a8; border-top-color: transparent; border-radius: 50%; transform: rotate(-15deg); }
+.ship { position: absolute; width: 160px; height: 240px; left: calc(50% - 80px); top: 42px; transform: rotate(38deg); animation: glide 4s ease-in-out infinite alternate; }
+.ship div { position: absolute; }
+.wing { inset: 75px 0 40px; background: #ed5562; clip-path: polygon(50% 0,100% 80%,100% 100%,50% 78%,0 100%,0 80%); }
+.cabin { inset: 0 40px 58px; border-radius: 50% 50% 22% 22% / 65% 65% 35% 35%; background: linear-gradient(#f9505f 23%,transparent 23% 86%,#ffb142 86%),linear-gradient(90deg,#f1d8dc,#fff 40%,#aaa8c0); }
+.glass { inset: 65px 56px auto; height: 36px; border-radius: 50%; border: 6px solid #393750; background: linear-gradient(135deg,#83eef6 42%,white 42% 52%,#54afcb 52%); }
+.engine { inset: 175px 60px 0; background: linear-gradient(#fff4a8,#ff724e); clip-path: polygon(0 0,100% 0,50% 100%); animation: burn .16s infinite alternate; transform-origin: top; }
+@keyframes glide { to { transform: translate(10px,-14px) rotate(42deg); } }
+@keyframes burn { to { transform: scaleY(.72); } }
+.clock { display: inline-flex; background: #080813; padding: .3em; font: bold clamp(30px,8vw,64px)/1 monospace; color: #ffba89; border-radius: 14px; transition: box-shadow .4s; }
+.clock:hover { box-shadow: 0 0 24px #ff96794d; }
+.clock > div { height: 1em; overflow: hidden; }
+span { display: block; height: 1em; }
+.hour { animation: tick 86400s steps(24) infinite; }
+.minute { animation: tick 3600s steps(60) infinite; }
+.second { animation: tick 60s steps(60) infinite; }
+@keyframes tick { to { transform: translateY(-100%); } }
+p { color: #d3bacc; font-size: 13px; }
